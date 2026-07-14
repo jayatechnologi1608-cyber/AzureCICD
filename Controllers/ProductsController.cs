@@ -19,7 +19,7 @@ namespace MyWebApi.Controllers
         [HttpGet("test")]
         public IActionResult data()
         {
-            return Ok("test");
+            return Ok("test1");
         }
     }
 }
