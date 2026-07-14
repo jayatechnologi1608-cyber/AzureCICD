@@ -12,7 +12,7 @@ namespace MyWebApi.Controllers
         [HttpGet("test")]
         public IActionResult data()
         {
-            return Ok("Sandeep");
+            return Ok("Sandeep Learning Design Pattern");
         }
     }
 }
