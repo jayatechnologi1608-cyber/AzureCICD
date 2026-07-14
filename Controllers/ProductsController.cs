@@ -12,7 +12,7 @@ namespace MyWebApi.Controllers
         [HttpGet("test")]
         public IActionResult data()
         {
-            return Ok("Hard work always pays");
+            return Ok("Hard work always pays even in worst situation");
         }
     }
 }
